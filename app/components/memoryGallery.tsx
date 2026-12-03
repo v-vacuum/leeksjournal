@@ -73,7 +73,7 @@ export default function MemoryGallery({ images }: { images: MemoryImage[] }) {
               top: "48%",
             }}
           >
-            <div>leek&apos;s</div>
+            <div>vivi&apos;s</div>
             <div>memory box</div>
           </motion.h1>
         )}
@@ -91,7 +91,7 @@ export default function MemoryGallery({ images }: { images: MemoryImage[] }) {
               top: "65px",
             }}
           >
-            <div>leek&apos;s memory box</div>
+            <div>vivi&apos;s memory box</div>
           </motion.h1>
         )}
       </AnimatePresence>
