@@ -11,13 +11,13 @@ const inriaSerif = Inria_Serif({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://vivijournal.vercel.app"),
-  title: "leek's journal",
+  title: "vivi's journal",
   description: "",
   icons: {
     icon: "/durama-favicon.png",
   },
   openGraph: {
-    title: "leek's journal",
+    title: "vivi's journal",
     description: "",
     images: [
       {
